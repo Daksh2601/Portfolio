@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Daksh Patel — Cloud Infrastructure & Security</title>
-<meta name="description" content="Cloud Infrastructure & Security Architect. Interactive network topology portfolio.">
+<title>Daksh Patel — IT Administrator & Network Engineer</title>
+<meta name="description" content="IT Administrator & Network Engineer | CCNA | Azure AD | Entra ID | Cisco Meraki | FortiGate | Microsoft 365. Toronto, ON.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
@@ -159,11 +159,8 @@ a { text-decoration: none; color: inherit; }
   user-select: none;
 }
 
-/* Nodes */
 .node-g { cursor: pointer; }
-.node-g .bg {
-  transition: stroke 0.25s, filter 0.25s;
-}
+.node-g .bg { transition: stroke 0.25s, filter 0.25s; }
 .node-g:hover .bg {
   stroke: rgba(0,168,255,0.95) !important;
   filter: drop-shadow(0 0 10px rgba(0,168,255,0.55));
@@ -173,13 +170,7 @@ a { text-decoration: none; color: inherit; }
   filter: drop-shadow(0 0 12px rgba(0,255,136,0.6));
 }
 
-/* Edges */
-.edge-hover {
-  fill: none;
-  stroke: transparent;
-  stroke-width: 14;
-  cursor: default;
-}
+.edge-hover { fill: none; stroke: transparent; stroke-width: 14; cursor: default; }
 .edge-vis {
   fill: none;
   stroke-width: 1;
@@ -191,7 +182,6 @@ a { text-decoration: none; color: inherit; }
   stroke: rgba(0,168,255,0.75) !important;
   opacity: 1 !important;
 }
-
 @keyframes flow { to { stroke-dashoffset: -24; } }
 
 /* ── OVERLAY ── */
@@ -233,7 +223,6 @@ a { text-decoration: none; color: inherit; }
   flex-shrink: 0;
   gap: 1rem;
 }
-
 .panel-hd-left .nid {
   font-family: var(--mono);
   font-size: 0.58rem;
@@ -242,11 +231,7 @@ a { text-decoration: none; color: inherit; }
   text-transform: uppercase;
   margin-bottom: 0.25rem;
 }
-.panel-hd-left .ntitle {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: var(--text);
-}
+.panel-hd-left .ntitle { font-size: 1.25rem; font-weight: 600; color: var(--text); }
 
 .panel-close {
   width: 30px; height: 30px;
@@ -258,9 +243,7 @@ a { text-decoration: none; color: inherit; }
   border-radius: 2px;
   transition: all 0.2s;
   flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: flex; align-items: center; justify-content: center;
 }
 .panel-close:hover { color: var(--text); border-color: rgba(0,168,255,0.5); }
 
@@ -286,22 +269,14 @@ a { text-decoration: none; color: inherit; }
   align-items: center;
   gap: 0.5rem;
 }
-.psec::before {
-  content: '';
-  display: inline-block;
-  width: 14px; height: 1px;
-  background: var(--blue);
-}
+.psec::before { content: ''; display: inline-block; width: 14px; height: 1px; background: var(--blue); }
 
 .status-badge {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+  display: flex; align-items: center; gap: 0.5rem;
   padding: 0.55rem 1rem;
   background: rgba(0,255,136,0.07);
   border: 1px solid rgba(0,255,136,0.25);
-  border-radius: 3px;
-  margin-bottom: 1.2rem;
+  border-radius: 3px; margin-bottom: 1.2rem;
 }
 .status-dot { width: 7px; height: 7px; background: var(--green); border-radius: 50%; animation: blink 2s ease-in-out infinite; }
 .status-label { font-family: var(--mono); font-size: 0.64rem; color: var(--green); letter-spacing: 0.12em; text-transform: uppercase; }
@@ -310,32 +285,15 @@ a { text-decoration: none; color: inherit; }
 .bio strong { color: var(--text); }
 
 .meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin-bottom: 0.4rem; }
-.meta-card {
-  background: var(--navy);
-  border: 1px solid var(--subtle);
-  padding: 0.9rem 1rem;
-  border-radius: 3px;
-}
-.meta-card .mlabel {
-  font-family: var(--mono);
-  font-size: 0.55rem;
-  color: var(--blue);
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  margin-bottom: 0.3rem;
-}
+.meta-card { background: var(--navy); border: 1px solid var(--subtle); padding: 0.9rem 1rem; border-radius: 3px; }
+.meta-card .mlabel { font-family: var(--mono); font-size: 0.55rem; color: var(--blue); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 0.3rem; }
 .meta-card .mval { font-size: 0.8rem; color: var(--text); font-weight: 500; }
 
 .cert-list { display: flex; flex-direction: column; gap: 0.6rem; }
 .cert-item {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  padding: 0.8rem 1rem;
-  background: var(--navy);
-  border: 1px solid var(--subtle);
-  border-radius: 3px;
-  transition: border-color 0.2s;
+  display: flex; align-items: center; gap: 0.8rem;
+  padding: 0.8rem 1rem; background: var(--navy);
+  border: 1px solid var(--subtle); border-radius: 3px; transition: border-color 0.2s;
 }
 .cert-item:hover { border-color: rgba(0,168,255,0.35); }
 .cert-icon { font-size: 1rem; width: 28px; text-align: center; flex-shrink: 0; }
@@ -343,113 +301,97 @@ a { text-decoration: none; color: inherit; }
 .cert-by { font-family: var(--mono); font-size: 0.58rem; color: var(--blue); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 0.15rem; }
 
 .proj-card {
-  display: block;
-  background: var(--navy);
-  border: 1px solid var(--subtle);
-  border-radius: 3px;
-  padding: 1rem 1.1rem;
-  margin-bottom: 0.65rem;
-  text-decoration: none;
-  color: inherit;
-  transition: all 0.2s;
+  display: block; background: var(--navy);
+  border: 1px solid var(--subtle); border-radius: 3px;
+  padding: 1rem 1.1rem; margin-bottom: 0.65rem;
+  text-decoration: none; color: inherit; transition: all 0.2s;
 }
-.proj-card:hover {
-  border-color: rgba(0,255,136,0.35);
-  background: rgba(0,255,136,0.03);
-  transform: translateX(3px);
-}
+.proj-card:hover { border-color: rgba(0,255,136,0.35); background: rgba(0,255,136,0.03); transform: translateX(3px); }
 .proj-num  { font-family: var(--mono); font-size: 0.55rem; color: var(--muted); letter-spacing: 0.12em; margin-bottom: 0.4rem; }
 .proj-name { font-size: 0.88rem; font-weight: 600; color: var(--text); margin-bottom: 0.45rem; }
 .proj-desc { font-size: 0.76rem; color: var(--muted); line-height: 1.6; margin-bottom: 0.6rem; }
 .proj-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.5rem; }
 .ptag {
-  font-family: var(--mono);
-  font-size: 0.55rem;
-  letter-spacing: 0.06em;
-  padding: 0.18rem 0.5rem;
-  border-radius: 2px;
-  text-transform: uppercase;
+  font-family: var(--mono); font-size: 0.55rem;
+  letter-spacing: 0.06em; padding: 0.18rem 0.5rem;
+  border-radius: 2px; text-transform: uppercase;
 }
 .ptag.g { color: var(--green); border: 1px solid rgba(0,255,136,0.3); background: rgba(0,255,136,0.06); }
 .ptag.b { color: var(--blue);  border: 1px solid rgba(0,168,255,0.3); background: rgba(0,168,255,0.06); }
 .proj-gh {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  font-family: var(--mono);
-  font-size: 0.6rem;
-  color: var(--green);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  border: 1px solid rgba(0,255,136,0.28);
-  padding: 0.25rem 0.6rem;
-  border-radius: 2px;
-  transition: all 0.2s;
+  display: inline-flex; align-items: center; gap: 0.3rem;
+  font-family: var(--mono); font-size: 0.6rem; color: var(--green);
+  letter-spacing: 0.08em; text-transform: uppercase;
+  border: 1px solid rgba(0,255,136,0.28); padding: 0.25rem 0.6rem;
+  border-radius: 2px; transition: all 0.2s;
 }
 .proj-card:hover .proj-gh { background: rgba(0,255,136,0.08); border-color: var(--green); }
 
 .skill-cat { margin-bottom: 1.4rem; }
 .skill-cat-label {
-  font-family: var(--mono);
-  font-size: 0.6rem;
-  color: var(--blue);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  margin-bottom: 0.7rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 1px solid var(--subtle);
+  font-family: var(--mono); font-size: 0.6rem; color: var(--blue);
+  letter-spacing: 0.18em; text-transform: uppercase;
+  margin-bottom: 0.7rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--subtle);
 }
 .skill-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .skill-pill {
-  font-family: var(--mono);
-  font-size: 0.66rem;
-  color: var(--muted);
-  padding: 0.32rem 0.75rem;
-  border: 1px solid var(--subtle);
-  border-radius: 2px;
-  letter-spacing: 0.04em;
-  cursor: default;
-  transition: all 0.2s;
+  font-family: var(--mono); font-size: 0.66rem; color: var(--muted);
+  padding: 0.32rem 0.75rem; border: 1px solid var(--subtle);
+  border-radius: 2px; letter-spacing: 0.04em; cursor: default; transition: all 0.2s;
 }
 .skill-pill:hover { color: var(--blue); border-color: rgba(0,168,255,0.4); background: var(--blue-dim); }
 
 .timeline { position: relative; padding-left: 1.4rem; }
 .timeline::before {
-  content: '';
-  position: absolute;
-  left: 0; top: 0; bottom: 0;
-  width: 1px;
-  background: linear-gradient(to bottom, var(--blue), transparent);
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 1px; background: linear-gradient(to bottom, var(--blue), transparent);
 }
 .tl-item { position: relative; margin-bottom: 2rem; }
 .tl-item::before {
-  content: '';
-  position: absolute;
-  left: -1.4rem; top: 0.25rem;
-  width: 7px; height: 7px;
-  background: var(--blue);
-  border-radius: 50%;
-  box-shadow: 0 0 8px var(--blue-glow);
+  content: ''; position: absolute; left: -1.4rem; top: 0.25rem;
+  width: 7px; height: 7px; background: var(--blue);
+  border-radius: 50%; box-shadow: 0 0 8px var(--blue-glow);
 }
+.tl-item.amber::before { background: var(--amber); box-shadow: 0 0 8px rgba(255,170,0,0.35); }
 .tl-period { font-family: var(--mono); font-size: 0.6rem; color: var(--blue); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.3rem; }
+.tl-item.amber .tl-period { color: var(--amber); }
 .tl-role   { font-size: 0.92rem; font-weight: 600; color: var(--text); margin-bottom: 0.1rem; }
 .tl-co     { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); letter-spacing: 0.06em; margin-bottom: 0.7rem; }
+.tl-promo  {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font-family: var(--mono); font-size: 0.58rem; color: var(--amber);
+  border: 1px solid rgba(255,170,0,0.3); background: rgba(255,170,0,0.06);
+  padding: 0.2rem 0.55rem; border-radius: 2px; letter-spacing: 0.08em;
+  text-transform: uppercase; margin-bottom: 0.7rem; display: block; width: fit-content;
+}
 .tl-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
 .tl-bullets li { font-size: 0.8rem; color: var(--muted); line-height: 1.6; padding-left: 1rem; position: relative; }
 .tl-bullets li::before { content: '→'; position: absolute; left: 0; color: var(--blue); }
+.tl-item.amber .tl-bullets li::before { color: var(--amber); }
+.tl-techs {
+  display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.8rem;
+}
+.tl-tech {
+  font-family: var(--mono); font-size: 0.55rem; color: var(--blue);
+  border: 1px solid rgba(0,168,255,0.25); background: rgba(0,168,255,0.06);
+  padding: 0.15rem 0.5rem; border-radius: 2px; letter-spacing: 0.06em; text-transform: uppercase;
+}
+.tl-divider {
+  height: 1px; background: var(--subtle); margin: 1.5rem 0;
+  position: relative;
+}
+.tl-divider::before {
+  content: 'EARLIER CAREER'; position: absolute; top: -0.5rem; left: 0;
+  font-family: var(--mono); font-size: 0.52rem; color: var(--subtle);
+  letter-spacing: 0.15em; background: var(--navy-l); padding-right: 0.5rem;
+}
 
 .contact-rows { display: flex; flex-direction: column; gap: 0.7rem; }
 .c-row {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-  padding: 0.9rem 1rem;
-  background: var(--navy);
-  border: 1px solid var(--subtle);
-  border-radius: 3px;
-  text-decoration: none;
-  color: inherit;
-  transition: all 0.2s;
+  display: flex; align-items: center; gap: 0.9rem;
+  padding: 0.9rem 1rem; background: var(--navy);
+  border: 1px solid var(--subtle); border-radius: 3px;
+  text-decoration: none; color: inherit; transition: all 0.2s;
 }
 .c-row:hover { border-color: rgba(0,168,255,0.4); background: var(--blue-dim); }
 .c-icon { font-family: var(--mono); font-size: 0.75rem; color: var(--blue); width: 20px; text-align: center; flex-shrink: 0; }
@@ -460,70 +402,36 @@ a { text-decoration: none; color: inherit; }
 
 /* ── EDGE TOOLTIP ── */
 #etip {
-  position: fixed;
-  z-index: 500;
-  background: var(--navy-l);
-  border: 1px solid rgba(0,168,255,0.3);
-  padding: 0.4rem 0.7rem;
-  font-family: var(--mono);
-  font-size: 0.6rem;
-  color: var(--muted);
-  letter-spacing: 0.06em;
-  pointer-events: none;
-  opacity: 0;
-  transform: translateY(-4px);
-  transition: all 0.2s;
-  border-radius: 2px;
-  white-space: nowrap;
+  position: fixed; z-index: 500;
+  background: var(--navy-l); border: 1px solid rgba(0,168,255,0.3);
+  padding: 0.4rem 0.7rem; font-family: var(--mono); font-size: 0.6rem;
+  color: var(--muted); letter-spacing: 0.06em; pointer-events: none;
+  opacity: 0; transform: translateY(-4px); transition: all 0.2s;
+  border-radius: 2px; white-space: nowrap;
 }
 #etip.show { opacity: 1; transform: translateY(0); }
 
-/* ── INTERACTION HINT ── */
+/* ── HINT ── */
 #hint {
-  position: fixed;
-  bottom: 1.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 2;
-  font-family: var(--mono);
-  font-size: 0.6rem;
-  color: var(--subtle);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  pointer-events: none;
+  position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%);
+  z-index: 2; font-family: var(--mono); font-size: 0.6rem; color: var(--subtle);
+  letter-spacing: 0.14em; text-transform: uppercase; pointer-events: none;
   animation: hintFade 1s ease 1.8s both;
 }
 @keyframes hintFade { from { opacity: 0; } to { opacity: 1; } }
 
 /* ── MOBILE ── */
-#mobile-view {
-  display: none;
-  overflow-y: auto;
-  padding: 60px 1rem 2rem;
-  height: 100vh;
-}
-
+#mobile-view { display: none; overflow-y: auto; padding: 60px 1rem 2rem; height: 100vh; }
 .mob-card {
-  background: var(--navy-l);
-  border: 1px solid var(--subtle);
-  border-radius: 4px;
-  padding: 1.2rem;
-  margin-bottom: 1rem;
-  opacity: 0;
-  transform: translateY(16px);
-  transition: all 0.5s ease;
+  background: var(--navy-l); border: 1px solid var(--subtle);
+  border-radius: 4px; padding: 1.2rem; margin-bottom: 1rem;
+  opacity: 0; transform: translateY(16px); transition: all 0.5s ease;
 }
 .mob-card.in { opacity: 1; transform: none; }
 .mob-card-label {
-  font-family: var(--mono);
-  font-size: 0.6rem;
-  color: var(--blue);
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  margin-bottom: 0.8rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+  font-family: var(--mono); font-size: 0.6rem; color: var(--blue);
+  letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 0.8rem;
+  display: flex; align-items: center; gap: 0.5rem;
 }
 .mob-card-label::before { content: ''; display: inline-block; width: 10px; height: 1px; background: var(--blue); }
 
@@ -532,18 +440,12 @@ a { text-decoration: none; color: inherit; }
   #topo-wrap { display: none; }
   #hint      { display: none; }
   #mobile-view { display: block; }
-  #panel {
-    width: 100%;
-    border-left: none;
-    border-top: 1px solid rgba(0,168,255,0.15);
-  }
+  #panel { width: 100%; border-left: none; border-top: 1px solid rgba(0,168,255,0.15); }
   .dash-metrics { display: none; }
   #dash { padding: 0 1rem; }
   .meta-grid { grid-template-columns: 1fr; }
 }
-@media (min-width: 769px) {
-  #mobile-view { display: none; }
-}
+@media (min-width: 769px) { #mobile-view { display: none; } }
 </style>
 </head>
 <body>
@@ -554,9 +456,9 @@ a { text-decoration: none; color: inherit; }
 <div id="dash">
   <span class="dash-logo">NET::DAKSH_PATEL</span>
   <div class="dash-metrics">
-    <div class="dash-metric"><span class="dash-blink"></span>NODES ONLINE: <span class="val">6</span></div>
-    <div class="dash-metric">UPTIME: <span class="val">2+ YRS</span></div>
-    <div class="dash-metric">PROTOCOLS: <span class="val blue">TCP/IP · BGP · OSPF</span></div>
+    <div class="dash-metric"><span class="dash-blink"></span>NODES ONLINE: <span class="val">7</span></div>
+    <div class="dash-metric">UPTIME: <span class="val">3+ YRS</span></div>
+    <div class="dash-metric">PROTOCOLS: <span class="val blue">TCP/IP · OSPF · BGP</span></div>
     <div class="dash-metric">LAST COMMIT: <span class="val amber" id="commit-date">TODAY</span></div>
     <div class="dash-metric">STATUS: <span class="val">AVAILABLE FOR WORK</span></div>
   </div>
@@ -566,9 +468,9 @@ a { text-decoration: none; color: inherit; }
   </div>
 </div>
 
-<!-- ── TOPOLOGY ── -->
+<!-- ── TOPOLOGY (hexagonal, 6 satellite nodes) ── -->
 <div id="topo-wrap">
-  <svg id="topo" viewBox="-380 -310 760 620" preserveAspectRatio="xMidYMid meet">
+  <svg id="topo" viewBox="-300 -295 600 590" preserveAspectRatio="xMidYMid meet">
     <defs>
       <filter id="glow-b" x="-50%" y="-50%" width="200%" height="200%">
         <feGaussianBlur stdDeviation="3" result="blur"/>
@@ -587,48 +489,52 @@ a { text-decoration: none; color: inherit; }
       </radialGradient>
     </defs>
 
-    <!-- Background grid -->
-    <rect x="-380" y="-310" width="760" height="620" fill="url(#grid-pat)"/>
+    <rect x="-300" y="-295" width="600" height="590" fill="url(#grid-pat)"/>
 
     <!-- Orbital rings -->
-    <circle cx="0" cy="0" r="90"  fill="none" stroke="rgba(0,168,255,0.05)" stroke-width="1" stroke-dasharray="4 8"/>
-    <circle cx="0" cy="0" r="160" fill="none" stroke="rgba(0,168,255,0.04)" stroke-width="1" stroke-dasharray="6 12"/>
-    <circle cx="0" cy="0" r="252" fill="none" stroke="rgba(0,168,255,0.025)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="85"  fill="none" stroke="rgba(0,168,255,0.05)" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle cx="0" cy="0" r="155" fill="none" stroke="rgba(0,168,255,0.04)" stroke-width="1" stroke-dasharray="6 12"/>
+    <circle cx="0" cy="0" r="255" fill="none" stroke="rgba(0,168,255,0.025)" stroke-width="1"/>
 
-    <!-- Core glow halo -->
+    <!-- Core halo -->
     <circle cx="0" cy="0" r="75" fill="url(#core-grad)">
-      <animate attributeName="r"       values="65;90;65"   dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0.4;1"    dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="r"       values="65;90;65" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.4;1"  dur="4s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- ── EDGES ── -->
+    <!-- ── EDGES (hexagonal layout, r=220) ── -->
     <!-- core → ABOUT  (0,-220) -->
     <g class="edge-g" data-tip="Latency: 1ms | Protocol: SSH | Uptime: 99.9%">
-      <path class="edge-hover" d="M 0,-42 L 0,-188"/>
-      <path class="edge-vis"   d="M 0,-42 L 0,-188" stroke="rgba(0,168,255,0.38)"/>
+      <path class="edge-hover" d="M 0,-38 L 0,-190"/>
+      <path class="edge-vis"   d="M 0,-38 L 0,-190" stroke="rgba(0,168,255,0.38)"/>
     </g>
-    <!-- core → PROJECTS  (209,-68) -->
+    <!-- core → PROJECTS  (190,-110) -->
     <g class="edge-g" data-tip="Latency: 3ms | Protocol: HTTPS | Type: Git">
-      <path class="edge-hover" d="M 38,-13 L 180,-58"/>
-      <path class="edge-vis"   d="M 38,-13 L 180,-58" stroke="rgba(0,168,255,0.38)"/>
+      <path class="edge-hover" d="M 33,-19 L 164,-95"/>
+      <path class="edge-vis"   d="M 33,-19 L 164,-95" stroke="rgba(0,168,255,0.38)"/>
     </g>
-    <!-- core → SKILLS  (129,178) -->
+    <!-- core → SKILLS  (190,110) -->
     <g class="edge-g" data-tip="Latency: 2ms | Protocol: BGP | Depth: Expert">
-      <path class="edge-hover" d="M 24,33 L 111,153"/>
-      <path class="edge-vis"   d="M 24,33 L 111,153" stroke="rgba(0,168,255,0.38)"/>
+      <path class="edge-hover" d="M 33,19 L 164,95"/>
+      <path class="edge-vis"   d="M 33,19 L 164,95" stroke="rgba(0,168,255,0.38)"/>
     </g>
-    <!-- core → EXPERIENCE  (-129,178) -->
-    <g class="edge-g" data-tip="Latency: 0ms | Protocol: OSPF | History: 2+ yrs">
-      <path class="edge-hover" d="M -24,33 L -111,153"/>
-      <path class="edge-vis"   d="M -24,33 L -111,153" stroke="rgba(0,168,255,0.38)"/>
+    <!-- core → EXPERIENCE  (0,220) -->
+    <g class="edge-g" data-tip="Latency: 0ms | Protocol: OSPF | History: 3+ yrs">
+      <path class="edge-hover" d="M 0,38 L 0,190"/>
+      <path class="edge-vis"   d="M 0,38 L 0,190" stroke="rgba(0,168,255,0.38)"/>
     </g>
-    <!-- core → CONTACT  (-209,-68) -->
+    <!-- core → CONTACT  (-190,110) -->
     <g class="edge-g" data-tip="Latency: 1ms | Protocol: SMTP | Status: Open">
-      <path class="edge-hover" d="M -38,-13 L -180,-58"/>
-      <path class="edge-vis"   d="M -38,-13 L -180,-58" stroke="rgba(0,168,255,0.38)"/>
+      <path class="edge-hover" d="M -33,19 L -164,95"/>
+      <path class="edge-vis"   d="M -33,19 L -164,95" stroke="rgba(0,168,255,0.38)"/>
+    </g>
+    <!-- core → EDUCATION  (-190,-110) -->
+    <g class="edge-g" data-tip="Latency: 1ms | Protocol: HTTPS | Certs: Active">
+      <path class="edge-hover" d="M -33,-19 L -164,-95"/>
+      <path class="edge-vis"   d="M -33,-19 L -164,-95" stroke="rgba(0,168,255,0.38)"/>
     </g>
 
-    <!-- ── PACKET LAYER (JS-driven) ── -->
+    <!-- ── PACKET LAYER ── -->
     <g id="packets"></g>
 
     <!-- ── NODES ── -->
@@ -641,24 +547,24 @@ a { text-decoration: none; color: inherit; }
       <circle cx="0" cy="0" r="38" fill="rgba(13,17,23,0.95)" stroke="rgba(0,168,255,0.75)" stroke-width="1.5" class="bg" filter="url(#glow-core)"/>
       <text x="0" y="-7" font-family="'JetBrains Mono',monospace" font-size="9.5" fill="#e6edf3" font-weight="600" text-anchor="middle" letter-spacing="2">DAKSH</text>
       <text x="0" y="5"  font-family="'JetBrains Mono',monospace" font-size="9.5" fill="#e6edf3" font-weight="600" text-anchor="middle" letter-spacing="1">PATEL</text>
-      <text x="0" y="16" font-family="'JetBrains Mono',monospace" font-size="6"   fill="rgba(0,168,255,0.7)" text-anchor="middle" letter-spacing="0.5">CLOUD · SECURITY</text>
+      <text x="0" y="17" font-family="'JetBrains Mono',monospace" font-size="5.5" fill="rgba(0,168,255,0.7)" text-anchor="middle" letter-spacing="0.5">IT ADMIN · NET ENG</text>
     </g>
 
     <!-- ABOUT  (0,-220) -->
     <g class="node-g" id="node-about" data-node="about" transform="translate(0,-220)">
       <circle cx="0" cy="0" r="50" fill="rgba(0,168,255,0.04)" stroke="none">
-        <animate attributeName="r"       values="38;52;38"     dur="5s" begin="0s"   repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.12;0.02;0.12" dur="5s" begin="0s" repeatCount="indefinite"/>
+        <animate attributeName="r"       values="38;52;38"       dur="5s"   begin="0s"   repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.12;0.02;0.12" dur="5s"   begin="0s"   repeatCount="indefinite"/>
       </circle>
       <circle cx="0" cy="0" r="30" fill="rgba(13,17,23,0.96)" stroke="rgba(0,168,255,0.48)" stroke-width="1.5" class="bg"/>
       <text x="0" y="-4" font-family="'JetBrains Mono',monospace" font-size="8"   fill="#e6edf3" font-weight="500" text-anchor="middle" letter-spacing="2">ABOUT</text>
       <text x="0" y="7"  font-family="'JetBrains Mono',monospace" font-size="5.5" fill="rgba(0,168,255,0.55)" text-anchor="middle">[01]</text>
     </g>
 
-    <!-- PROJECTS  (209,-68) -->
-    <g class="node-g" id="node-projects" data-node="projects" transform="translate(209,-68)">
+    <!-- PROJECTS  (190,-110) -->
+    <g class="node-g" id="node-projects" data-node="projects" transform="translate(190,-110)">
       <circle cx="0" cy="0" r="50" fill="rgba(0,168,255,0.04)" stroke="none">
-        <animate attributeName="r"       values="38;52;38"     dur="5.5s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="r"       values="38;52;38"       dur="5.5s" begin="0.8s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.12;0.02;0.12" dur="5.5s" begin="0.8s" repeatCount="indefinite"/>
       </circle>
       <circle cx="0" cy="0" r="30" fill="rgba(13,17,23,0.96)" stroke="rgba(0,168,255,0.48)" stroke-width="1.5" class="bg"/>
@@ -666,10 +572,10 @@ a { text-decoration: none; color: inherit; }
       <text x="0" y="7"  font-family="'JetBrains Mono',monospace" font-size="5.5" fill="rgba(0,168,255,0.55)" text-anchor="middle">[02]</text>
     </g>
 
-    <!-- SKILLS  (129,178) -->
-    <g class="node-g" id="node-skills" data-node="skills" transform="translate(129,178)">
+    <!-- SKILLS  (190,110) -->
+    <g class="node-g" id="node-skills" data-node="skills" transform="translate(190,110)">
       <circle cx="0" cy="0" r="50" fill="rgba(0,168,255,0.04)" stroke="none">
-        <animate attributeName="r"       values="38;52;38"     dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="r"       values="38;52;38"       dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.12;0.02;0.12" dur="4.8s" begin="1.6s" repeatCount="indefinite"/>
       </circle>
       <circle cx="0" cy="0" r="30" fill="rgba(13,17,23,0.96)" stroke="rgba(0,168,255,0.48)" stroke-width="1.5" class="bg"/>
@@ -677,26 +583,37 @@ a { text-decoration: none; color: inherit; }
       <text x="0" y="7"  font-family="'JetBrains Mono',monospace" font-size="5.5" fill="rgba(0,168,255,0.55)" text-anchor="middle">[03]</text>
     </g>
 
-    <!-- EXPERIENCE  (-129,178) -->
-    <g class="node-g" id="node-experience" data-node="experience" transform="translate(-129,178)">
+    <!-- EXPERIENCE  (0,220) -->
+    <g class="node-g" id="node-experience" data-node="experience" transform="translate(0,220)">
       <circle cx="0" cy="0" r="50" fill="rgba(0,168,255,0.04)" stroke="none">
-        <animate attributeName="r"       values="38;52;38"     dur="6s" begin="2.4s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.12;0.02;0.12" dur="6s" begin="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="r"       values="38;52;38"       dur="6s"   begin="2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.12;0.02;0.12" dur="6s"   begin="2.4s" repeatCount="indefinite"/>
       </circle>
       <circle cx="0" cy="0" r="30" fill="rgba(13,17,23,0.96)" stroke="rgba(0,168,255,0.48)" stroke-width="1.5" class="bg"/>
       <text x="0" y="-4" font-family="'JetBrains Mono',monospace" font-size="6.8" fill="#e6edf3" font-weight="500" text-anchor="middle" letter-spacing="1">EXPERIENCE</text>
       <text x="0" y="7"  font-family="'JetBrains Mono',monospace" font-size="5.5" fill="rgba(0,168,255,0.55)" text-anchor="middle">[04]</text>
     </g>
 
-    <!-- CONTACT  (-209,-68) -->
-    <g class="node-g" id="node-contact" data-node="contact" transform="translate(-209,-68)">
+    <!-- CONTACT  (-190,110) -->
+    <g class="node-g" id="node-contact" data-node="contact" transform="translate(-190,110)">
       <circle cx="0" cy="0" r="50" fill="rgba(0,168,255,0.04)" stroke="none">
-        <animate attributeName="r"       values="38;52;38"     dur="5.2s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="r"       values="38;52;38"       dur="5.2s" begin="0.4s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.12;0.02;0.12" dur="5.2s" begin="0.4s" repeatCount="indefinite"/>
       </circle>
       <circle cx="0" cy="0" r="30" fill="rgba(13,17,23,0.96)" stroke="rgba(0,168,255,0.48)" stroke-width="1.5" class="bg"/>
       <text x="0" y="-4" font-family="'JetBrains Mono',monospace" font-size="8"   fill="#e6edf3" font-weight="500" text-anchor="middle" letter-spacing="2">CONTACT</text>
       <text x="0" y="7"  font-family="'JetBrains Mono',monospace" font-size="5.5" fill="rgba(0,168,255,0.55)" text-anchor="middle">[05]</text>
+    </g>
+
+    <!-- EDUCATION  (-190,-110) -->
+    <g class="node-g" id="node-education" data-node="education" transform="translate(-190,-110)">
+      <circle cx="0" cy="0" r="50" fill="rgba(0,168,255,0.04)" stroke="none">
+        <animate attributeName="r"       values="38;52;38"       dur="4.6s" begin="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.12;0.02;0.12" dur="4.6s" begin="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="30" fill="rgba(13,17,23,0.96)" stroke="rgba(0,168,255,0.48)" stroke-width="1.5" class="bg"/>
+      <text x="0" y="-4" font-family="'JetBrains Mono',monospace" font-size="7"   fill="#e6edf3" font-weight="500" text-anchor="middle" letter-spacing="1.5">EDUCATION</text>
+      <text x="0" y="7"  font-family="'JetBrains Mono',monospace" font-size="5.5" fill="rgba(0,168,255,0.55)" text-anchor="middle">[06]</text>
     </g>
 
   </svg>
@@ -727,30 +644,27 @@ a { text-decoration: none; color: inherit; }
 <div id="mobile-view">
   <div class="mob-card">
     <div class="mob-card-label">About</div>
-    <p class="bio">Cloud Infrastructure &amp; Security Architect based in <strong>Toronto, Ontario</strong>. Designing hybrid Azure environments, hardened network perimeters, and enterprise-grade systems at <strong>Konverge Technologies</strong>.</p>
+    <p class="bio">CCNA-certified <strong>IT Administrator &amp; Network Engineer</strong> based in <strong>Toronto, Ontario</strong> with 3+ years of hands-on experience across network infrastructure, systems administration, and cloud environments.</p>
     <div class="meta-grid" style="margin-top:0.8rem;">
       <div class="meta-card"><div class="mlabel">Email</div><div class="mval">daksh4959@gmail.com</div></div>
       <div class="meta-card"><div class="mlabel">Phone</div><div class="mval">+1 (437) 262-3143</div></div>
       <div class="meta-card"><div class="mlabel">Location</div><div class="mval">Toronto, Ontario, Canada</div></div>
-      <div class="meta-card"><div class="mlabel">Education</div><div class="mval">Loyalist College — CST</div></div>
-    </div>
-  </div>
-  <div class="mob-card">
-    <div class="mob-card-label">Certifications</div>
-    <div class="cert-list">
-      <div class="cert-item"><span class="cert-icon">◈</span><div><div class="cert-name">CCNA</div><div class="cert-by">Cisco Systems</div></div></div>
-      <div class="cert-item"><span class="cert-icon">☁</span><div><div class="cert-name">AWS Cloud Practitioner</div><div class="cert-by">Amazon Web Services</div></div></div>
-      <div class="cert-item"><span class="cert-icon">◉</span><div><div class="cert-name">Diploma — Computer System Technician</div><div class="cert-by">Loyalist College</div></div></div>
+      <div class="meta-card"><div class="mlabel">Education</div><div class="mval">Loyalist College — CST (2022–2024)</div></div>
     </div>
   </div>
   <div class="mob-card">
     <div class="mob-card-label">Experience — Konverge Technologies</div>
     <div style="display:flex;flex-direction:column;gap:0.5rem;">
-      <p class="bio" style="margin:0">• Enterprise MDM migration: Cisco MDM → Microsoft Intune — 100% fleet migrated</p>
-      <p class="bio" style="margin:0">• Zero-Trust auth via Windows Hello for Business — org-wide rollout</p>
-      <p class="bio" style="margin:0">• Multi-site network migration across 3 Canadian branch offices (Cisco Meraki)</p>
-      <p class="bio" style="margin:0">• Hybrid Azure cloud: App Gateway, WAF, Load Balancer, Security Center — 24/7 uptime</p>
-      <p class="bio" style="margin:0">• Fortinet &amp; Cisco firewall architecture, NAT, Site-to-Site VPN hardening</p>
+      <p class="bio" style="margin:0"><strong>Network Engineer</strong> (May 2026 – Present): OSPF routing, VLAN segmentation, FortiGate firewall, Cisco Meraki, Site-to-Site IPsec VPN, Cisco AnyConnect.</p>
+      <p class="bio" style="margin:0"><strong>IT Administrator</strong> (Apr 2024 – May 2026): AD/Entra ID, M365 admin, FortiGate, Cisco Meraki, Zabbix 7.0 (77+ metrics), PC imaging, endpoint security, SOPs.</p>
+    </div>
+  </div>
+  <div class="mob-card">
+    <div class="mob-card-label">Education & Certs</div>
+    <div class="cert-list">
+      <div class="cert-item"><span class="cert-icon">◈</span><div><div class="cert-name">CCNA</div><div class="cert-by">Cisco Systems</div></div></div>
+      <div class="cert-item"><span class="cert-icon">☁</span><div><div class="cert-name">AWS Cloud Practitioner</div><div class="cert-by">Amazon Web Services</div></div></div>
+      <div class="cert-item"><span class="cert-icon">◉</span><div><div class="cert-name">Loyalist College — Computer System Technician</div><div class="cert-by">Aug 2022 – Apr 2024</div></div></div>
     </div>
   </div>
   <div class="mob-card">
@@ -772,48 +686,37 @@ a { text-decoration: none; color: inherit; }
   const canvas = document.getElementById('bg-canvas');
   const ctx    = canvas.getContext('2d');
   let W, H;
-
-  function resize() {
-    W = canvas.width  = window.innerWidth;
-    H = canvas.height = window.innerHeight;
-  }
-
+  function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
   const pts = Array.from({ length: 28 }, () => ({
     x: Math.random(), y: Math.random(),
-    vx: (Math.random() - 0.5) * 0.00014,
-    vy: (Math.random() - 0.5) * 0.00014,
-    r:  Math.random() * 1.2 + 0.4,
-    a:  Math.random() * 0.16 + 0.04,
+    vx: (Math.random() - 0.5) * 0.00014, vy: (Math.random() - 0.5) * 0.00014,
+    r: Math.random() * 1.2 + 0.4, a: Math.random() * 0.16 + 0.04,
   }));
-
   function draw() {
     ctx.clearRect(0, 0, W, H);
     for (const p of pts) {
       p.x += p.vx; p.y += p.vy;
       if (p.x < 0 || p.x > 1) p.vx *= -1;
       if (p.y < 0 || p.y > 1) p.vy *= -1;
-      ctx.beginPath();
-      ctx.arc(p.x * W, p.y * H, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(0,168,255,${p.a})`;
-      ctx.fill();
+      ctx.beginPath(); ctx.arc(p.x * W, p.y * H, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(0,168,255,${p.a})`; ctx.fill();
     }
     requestAnimationFrame(draw);
   }
-
-  resize();
-  draw();
+  resize(); draw();
   window.addEventListener('resize', resize);
 })();
 
 /* ═══════════════════════════════════════════════
-   PACKET ANIMATION
+   PACKET ANIMATION  (hexagonal edge coords)
 ═══════════════════════════════════════════════ */
 const EDGES = {
-  about:      { from: [0,-42],   to: [0,-188]   },
-  projects:   { from: [38,-13],  to: [180,-58]  },
-  skills:     { from: [24,33],   to: [111,153]  },
-  experience: { from: [-24,33],  to: [-111,153] },
-  contact:    { from: [-38,-13], to: [-180,-58] },
+  about:     { from: [0,-38],   to: [0,-190]   },
+  projects:  { from: [33,-19],  to: [164,-95]  },
+  skills:    { from: [33,19],   to: [164,95]   },
+  experience:{ from: [0,38],    to: [0,190]    },
+  contact:   { from: [-33,19],  to: [-164,95]  },
+  education: { from: [-33,-19], to: [-164,-95] },
 };
 
 const PKTS = [
@@ -827,12 +730,13 @@ const PKTS = [
   { e:'experience', t:0.8,  s:0.003,  c:'#00ff88' },
   { e:'contact',    t:0.45, s:0.004,  c:'#00ff88' },
   { e:'contact',    t:0.9,  s:0.0035, c:'#00a8ff' },
+  { e:'education',  t:0.15, s:0.004,  c:'#00a8ff' },
+  { e:'education',  t:0.6,  s:0.003,  c:'#ffaa00' },
 ];
 
 const svgNS  = 'http://www.w3.org/2000/svg';
 const pktGrp = document.getElementById('packets');
-
-const pktEls = PKTS.map((_, i) => {
+const pktEls = PKTS.map(() => {
   const el = document.createElementNS(svgNS, 'circle');
   el.setAttribute('r', '2.5');
   pktGrp.appendChild(el);
@@ -863,41 +767,29 @@ const PANEL_META = {
   skills:     { nid: 'NODE::003', title: 'Skills' },
   experience: { nid: 'NODE::004', title: 'Experience' },
   contact:    { nid: 'NODE::005', title: 'Contact' },
+  education:  { nid: 'NODE::006', title: 'Education' },
 };
 
 function htmlAbout() {
   return `
 <div class="status-badge"><div class="status-dot"></div><span class="status-label">Available for New Opportunities</span></div>
-<p class="bio">Cloud Infrastructure &amp; Security Architect based in <strong>Toronto, Ontario, Canada</strong>. I design hybrid Azure environments, harden network perimeters, and build enterprise-grade systems built for scale and resilience.</p>
-<p class="bio">Starting from deep curiosity about how networks work, I progressed through formal training at <strong>Loyalist College</strong> into leading enterprise infrastructure migrations and zero-trust security deployments at <strong>Konverge Technologies</strong> — moving from thinking in tasks to thinking in <strong>systems</strong>.</p>
+<p class="bio">CCNA-certified <strong>IT Administrator &amp; Network Engineer</strong> based in <strong>Toronto, Ontario, Canada</strong> with <strong>3+ years</strong> of hands-on experience across network infrastructure, systems administration, and cloud environments.</p>
+<p class="bio">My work spans real-world production environments — site-to-site VPN deployments, Active Directory and <strong>Entra ID</strong> administration, <strong>Microsoft 365</strong> management, <strong>FortiGate</strong> firewall policy, <strong>Cisco Meraki</strong> networking, and end-to-end troubleshooting under pressure. At <strong>Konverge Technologies</strong> I manage the full IT environment independently. Beyond my day job I've built <strong>11 independently documented IT home lab projects</strong> — all on GitHub.</p>
 <div class="psec">Identity</div>
 <div class="meta-grid">
   <div class="meta-card"><div class="mlabel">Location</div><div class="mval">Toronto, Ontario, Canada</div></div>
   <div class="meta-card"><div class="mlabel">Phone</div><div class="mval">+1 (437) 262-3143</div></div>
   <div class="meta-card"><div class="mlabel">Email</div><div class="mval">daksh4959@gmail.com</div></div>
-  <div class="meta-card"><div class="mlabel">Education</div><div class="mval">Loyalist College — CST Diploma</div></div>
+  <div class="meta-card"><div class="mlabel">Current Role</div><div class="mval">Network Engineer @ Konverge</div></div>
 </div>
-<div class="psec">Certifications</div>
-<div class="cert-list">
-  <div class="cert-item">
-    <span class="cert-icon">◈</span>
-    <div><div class="cert-name">Cisco Certified Network Associate (CCNA)</div><div class="cert-by">Cisco Systems</div></div>
-  </div>
-  <div class="cert-item">
-    <span class="cert-icon">☁</span>
-    <div><div class="cert-name">AWS Cloud Practitioner</div><div class="cert-by">Amazon Web Services</div></div>
-  </div>
-  <div class="cert-item">
-    <span class="cert-icon">◉</span>
-    <div><div class="cert-name">Diploma — Computer System Technician</div><div class="cert-by">Loyalist College, Toronto</div></div>
-  </div>
-</div>`;
+<div class="psec">Open to Roles</div>
+<p class="bio" style="margin:0">IT Administrator · Network Administrator · Systems Administrator · Junior Network Engineer — across the GTA and remote.</p>`;
 }
 
 function htmlProjects() {
   const projects = [
     { num:'01', name:'VLAN & Inter-VLAN Routing Lab',
-      desc:'3-department enterprise network in Cisco Packet Tracer — VLAN segmentation (IT/HR/Guest), 802.1Q trunking, Layer 3 inter-VLAN routing via SVI on a Cisco 3560, and extended ACLs blocking Guest traffic from internal networks.',
+      desc:'3-department enterprise network in Cisco Packet Tracer — VLAN segmentation (IT/HR/Guest), 802.1Q trunking, Layer 3 inter-VLAN routing via SVI on a Cisco 3560, extended ACLs blocking Guest traffic from internal networks.',
       tags:[['g','Cisco Packet Tracer'],['b','VLAN'],['b','802.1Q Trunking'],['b','Inter-VLAN Routing'],['b','ACL'],['g','CCNA Lab']],
       url:'https://github.com/Daksh2601/vlan-intervlan-routing-lab' },
     { num:'02', name:'DNS & DHCP Server Lab — Ubuntu Server',
@@ -905,11 +797,11 @@ function htmlProjects() {
       tags:[['g','Ubuntu Server 24.04'],['b','BIND9 DNS'],['b','ISC-DHCP'],['b','Netplan'],['b','SSH'],['g','Linux Admin']],
       url:'https://github.com/Daksh2601/dns-dhcp-linux-lab' },
     { num:'03', name:'Active Directory Home Lab',
-      desc:'Windows Server 2022 domain controller on Azure (Standard_D2s_v3) — lab.local AD domain with 3 OUs, 3 user accounts, and 3 GPOs including Password Policy, HR Desktop Lockdown, and IT Drive Mapping. Managed remotely via Azure Bastion.',
+      desc:'Windows Server 2022 domain controller on Azure (Standard_D2s_v3) — lab.local AD domain with 3 OUs, 3 user accounts, 3 GPOs including Password Policy, HR Desktop Lockdown, and IT Drive Mapping. Remote access via Azure Bastion.',
       tags:[['g','Windows Server 2022'],['b','Active Directory'],['b','Azure VM'],['b','Group Policy'],['b','OUs & Users'],['g','Azure Bastion']],
       url:'https://github.com/Daksh2601/active-directory-lab' },
     { num:'04', name:'Site-to-Site IPsec VPN Lab',
-      desc:'Full IKEv1 IPsec VPN tunnel between two Cisco routers (HQ and Branch) in Packet Tracer — Phase 1 ISAKMP (AES, SHA, DH Group 2) and Phase 2 IPsec transform set with pre-shared key auth. Verified tunnel with QM_IDLE state and encrypted traffic.',
+      desc:'Full IKEv1 IPsec VPN tunnel between two Cisco routers in Packet Tracer — Phase 1 ISAKMP (AES, SHA, DH Group 2) and Phase 2 IPsec transform set with pre-shared key auth. Verified tunnel with QM_IDLE state and encrypted traffic confirmation.',
       tags:[['g','Cisco Packet Tracer'],['b','IPsec VPN'],['b','IKEv1'],['b','AES Encryption'],['b','Pre-Shared Key'],['g','CCNA Lab']],
       url:'https://github.com/Daksh2601/site-to-site-vpn-lab' },
     { num:'05', name:'Network Monitoring with Zabbix',
@@ -917,31 +809,30 @@ function htmlProjects() {
       tags:[['g','Zabbix 7.0 LTS'],['b','Ubuntu Server'],['b','SNMP Monitoring'],['b','Custom Dashboard'],['b','Alert Triggers'],['g','MySQL']],
       url:'https://github.com/Daksh2601/network-monitoring-zabbix-lab' },
     { num:'06', name:'Firewall Lab with pfSense',
-      desc:'pfSense 2.7.2 on UTM/QEMU (M1 Mac) — WAN/LAN interfaces, 4 firewall aliases (LAN_NET, ADMIN_HOST, BLOCKED_PORTS, WEB_PORTS), rules blocking Telnet while permitting HTTP/HTTPS and DNS. Automatic outbound NAT for LAN internet access.',
+      desc:'pfSense 2.7.2 on UTM/QEMU (M1 Mac) — WAN/LAN interfaces, 4 firewall aliases, rules blocking Telnet while permitting HTTP/HTTPS and DNS. Automatic outbound NAT for LAN internet access.',
       tags:[['g','pfSense 2.7.2'],['b','UTM / QEMU'],['b','Firewall Rules'],['b','NAT'],['b','Aliases'],['g','Network Security']],
       url:'https://github.com/Daksh2601/pfsense-firewall-lab' },
     { num:'07', name:'Full Enterprise Network Simulation — Capstone',
-      desc:'HQ and Branch offices in Packet Tracer — VLANs (10/20/30), inter-VLAN routing via SVI on L3 switch, static routing, GRE Tunnel (Tunnel10) over 172.16.0.0/30 overlay, and extended ACLs blocking Branch from HR and Management. End-to-end verified across 4 hops.',
+      desc:'HQ and Branch offices in Packet Tracer — VLANs (10/20/30), inter-VLAN routing via SVI on L3 switch, static routing, GRE Tunnel (Tunnel10) over 172.16.0.0/30, and extended ACLs. End-to-end verified across 4 hops.',
       tags:[['g','Cisco Packet Tracer'],['b','VLANs'],['b','GRE Tunnel'],['b','Static Routing'],['b','ACLs'],['b','L3 Switch'],['g','Capstone']],
       url:'https://github.com/Daksh2601/enterprise-network-simulation' },
     { num:'08', name:'Python Network Automation',
-      desc:'Automated config backup system using Python and Paramiko — SSH to routers, pull running configs, save with timestamps for version history. Mock Cisco router simulator, daily cron backup at 2:00 AM, SMTP email alerts for failures, full audit logging.',
-      tags:[['g','Python 3.12'],['b','Paramiko'],['b','SSH Automation'],['b','Cron Job'],['b','Bash'],['g','Ubuntu Server']],
+      desc:'Automated config backup system using Python and Paramiko — SSH to routers, pull running configs, save with timestamps. Mock Cisco router simulator, daily cron backup at 2:00 AM, SMTP email alerts for failures, full audit logging.',
+      tags:[['g','Python 3.12'],['b','Paramiko'],['b','SSH Automation'],['b','Cron Job'],['b','SMTP Alerting'],['g','Ubuntu Server']],
       url:'https://github.com/Daksh2601/python-network-automation' },
     { num:'09', name:'Windows Server Enterprise Lab',
-      desc:'Production-style Windows Server 2022 on Azure — AD (corp.local), AD-integrated DNS, DHCP with CORP-LAN scope, 4 department shared folders with group-based permissions, and 6 GPOs including password policy and drive mappings. Domain-joined Windows 10 Enterprise client.',
+      desc:'Production-style Windows Server 2022 on Azure — AD (corp.local), AD-integrated DNS, DHCP with CORP-LAN scope, 4 department shared folders with group-based permissions, 6 GPOs. Domain-joined Windows 10 Enterprise client verified.',
       tags:[['g','Windows Server 2022'],['b','Active Directory'],['b','Group Policy'],['b','DNS & DHCP'],['b','Azure VM'],['g','Enterprise Lab']],
       url:'https://github.com/Daksh2601/windows-server-enterprise-lab' },
     { num:'10', name:'AI-Powered IT Self-Service Bot',
-      desc:'AI IT support system using Python and Claude API — detects disk/memory/CPU/DNS/login issues, classifies as user-fixable or admin-required, generates plain-English fix instructions via AI, and emails users directly. Free alternative to enterprise AI helpdesks costing $29–55/agent/month.',
+      desc:'AI IT support system using Python and Claude API — detects disk/memory/CPU/DNS/login issues, classifies as user-fixable or admin-required, generates plain-English fix instructions, and emails users directly. Self-hosted alternative to enterprise helpdesks.',
       tags:[['g','Python 3.12'],['b','Claude API'],['b','AIOps'],['b','IT Automation'],['b','Email Alerts'],['g','AI Innovation']],
       url:'https://github.com/Daksh2601/ai-it-self-service-bot' },
     { num:'11', name:'Automated User Onboarding & Offboarding',
-      desc:'PowerShell automation: HR drops a CSV → script creates AD accounts in the correct OU, assigns security groups, generates passwords, creates home directories. Offboarding disables accounts, removes groups, moves to Disabled Users OU. Hourly via Task Scheduler — 30–45 min manual work → under 5 seconds per employee.',
+      desc:'PowerShell automation: HR drops a CSV → script creates AD accounts, assigns groups, generates passwords, creates home directories. Offboarding disables accounts, removes groups, moves to Disabled Users OU. Runs hourly via Task Scheduler — 30–45 min of manual work reduced to under 5 seconds.',
       tags:[['g','PowerShell'],['b','Active Directory'],['b','Automation'],['b','Task Scheduler'],['b','User Provisioning'],['g','Enterprise']],
       url:'https://github.com/Daksh2601/automated-user-onboarding' },
   ];
-
   return projects.map(p => `
 <a href="${p.url}" target="_blank" rel="noopener" class="proj-card">
   <div class="proj-num">PROJECT ${p.num}</div>
@@ -954,18 +845,19 @@ function htmlProjects() {
 
 function htmlSkills() {
   const cats = [
-    { label: 'Cloud & Azure',
-      pills: ['Microsoft Azure','Azure AD','Azure Monitor','Log Analytics','Application Gateway','WAF','Load Balancer','Azure Security Center','Microsoft Intune','Office 365'] },
+    { label: 'Cloud & Identity',
+      pills: ['Microsoft Azure','Azure AD (Entra ID)','Microsoft 365','Exchange Online','Teams & SharePoint','Azure Monitor','Log Analytics','Microsoft Intune','MFA / Conditional Access','Hyper-V'] },
     { label: 'Network & Security',
-      pills: ['Fortinet Firewall','Cisco IOS','Cisco Meraki','Cisco ISE','WatchGuard','Juniper','OSPF','BGP','EIGRP','Site-to-Site VPN','VLAN / STP / ACL'] },
+      pills: ['Cisco Meraki','FortiGate Firewall','Cisco IOS','Cisco AnyConnect VPN','Site-to-Site IPsec VPN','OSPF','BGP','VLANs / STP / 802.1Q','ACLs','NAT / DNS / DHCP','TCP/IP'] },
     { label: 'Identity & Endpoint',
-      pills: ['Active Directory','Group Policy (GPO)','RBAC','IAM Policies','Windows Hello for Business','MDM / MAM'] },
-    { label: 'Virtualization & Ops',
-      pills: ['VMware ESXi','Windows Server','Linux (Ubuntu)','Wireshark','MS Visio','Site24x7','DNS / DHCP / NAT','TCP/IP','SNMP','Zabbix','pfSense'] },
+      pills: ['Active Directory','Group Policy (GPO)','RBAC','IAM Policies','Windows Hello for Business','MDM / MAM','PC Imaging','Patch Management','Endpoint Security Compliance'] },
+    { label: 'Monitoring & Ops',
+      pills: ['Zabbix 7.0 LTS','SNMP','Wireshark','Site24x7','Azure Monitor','Custom Dashboards','Alert Triggers','Incident Response'] },
+    { label: 'Virtualization & Systems',
+      pills: ['VMware ESXi','Hyper-V','Windows Server 2022','Ubuntu Server 24.04','Linux Admin','MS Visio','IT Asset Management','Documentation / SOPs'] },
     { label: 'Automation & Scripting',
-      pills: ['Python 3.12','PowerShell','Paramiko / SSH','Bash','Cron Jobs','Claude API','AIOps'] },
+      pills: ['Python 3.12','PowerShell','Paramiko / SSH','Bash','Cron Jobs','Claude API','AIOps','Network Config Backup'] },
   ];
-
   return cats.map(c => `
 <div class="skill-cat">
   <div class="skill-cat-label">${c.label}</div>
@@ -976,36 +868,129 @@ function htmlSkills() {
 function htmlExperience() {
   return `
 <div class="timeline">
+
+  <!-- ── KONVERGE TECHNOLOGIES ── -->
   <div class="tl-item">
-    <div class="tl-period">2023 — Present</div>
-    <div class="tl-role">IT Infrastructure Analyst — Cloud & Security</div>
-    <div class="tl-co">Konverge Technologies · Toronto, Ontario</div>
+    <div class="tl-period">May 2026 — Present · 2 months</div>
+    <div class="tl-role">Network Engineer</div>
+    <div class="tl-co">Konverge Technologies NA · Toronto, ON</div>
+    <span class="tl-promo">↑ Promoted from IT Administrator</span>
     <ul class="tl-bullets">
-      <li>Led full enterprise MDM migration from Cisco MDM to <strong>Microsoft Intune (Azure)</strong> — redesigning the endpoint management layer with modern compliance controls, automated enrollment policies, and zero-trust device access. <strong>100% fleet migrated.</strong></li>
-      <li>Implemented <strong>Windows Hello for Business</strong> organization-wide — eliminating password-based authentication vulnerabilities with hardware-bound, biometric-backed identity verification across all managed endpoints.</li>
-      <li>Spearheaded network migration across <strong>3 Canadian branch locations</strong> — re-architecting topology, deploying Cisco Meraki switching, establishing secure VPN tunnels, and delivering full documentation coverage per site.</li>
-      <li>Designed and administered a <strong>hybrid Azure cloud environment</strong> — Application Gateway, WAF, Load Balancer, Log Analytics, and Azure Security Center as an integrated monitored security perimeter. <strong>24/7 uptime.</strong></li>
-      <li>Configured and maintained <strong>Fortinet and Cisco firewall rulesets</strong> — NAT policies, Site-to-Site VPN, and periodic security audits to close attack surface vulnerabilities proactively.</li>
-      <li>Operated as <strong>Tier 2/3 escalation authority</strong> — resolving Layer 2 through Layer 7 issues under SLA pressure, maintaining SOPs and low-level design documentation.</li>
+      <li>Manage full network operations — <strong>OSPF routing</strong>, VLAN segmentation, <strong>FortiGate</strong> firewall policy, and <strong>Cisco Meraki</strong> infrastructure across production environments.</li>
+      <li>Configure and maintain <strong>Site-to-Site IPsec VPN</strong> tunnels and <strong>Cisco AnyConnect</strong> remote access VPN for distributed workforce.</li>
+      <li>Contributing to a multi-branch network migration — routing protocol configuration and connectivity validation across office locations.</li>
+    </ul>
+    <div class="tl-techs">
+      <span class="tl-tech">OSPF</span><span class="tl-tech">FortiGate</span><span class="tl-tech">Cisco Meraki</span><span class="tl-tech">IPsec VPN</span><span class="tl-tech">AnyConnect</span><span class="tl-tech">VLANs</span>
+    </div>
+  </div>
+
+  <div class="tl-item">
+    <div class="tl-period">April 2024 — May 2026 · 2 years 2 months</div>
+    <div class="tl-role">Information Technology Administrator</div>
+    <div class="tl-co">Konverge Technologies NA · Toronto, ON</div>
+    <ul class="tl-bullets">
+      <li><strong>Helpdesk &amp; Support</strong> — Tier 1/Tier 2 technical support for hardware, software, networking, and enterprise application issues across Windows 7/10/11 environments.</li>
+      <li><strong>Identity &amp; Cloud</strong> — Active Directory and <strong>Azure AD (Entra ID)</strong> user management, <strong>Microsoft 365</strong> administration including Exchange Online, Teams, and SharePoint.</li>
+      <li><strong>Networking &amp; Security</strong> — Cisco Meraki networking, <strong>FortiGate</strong> firewall administration (NAT, VPN tunnels, ACLs), Cisco AnyConnect VPN configuration and troubleshooting.</li>
+      <li><strong>Infrastructure Monitoring</strong> — Network performance monitoring using Wireshark, Azure Monitor, and Site24x7; proactive alert investigation and incident response.</li>
+      <li><strong>Endpoint &amp; Deployment</strong> — PC imaging, software deployment, patch management, and endpoint security compliance across all managed devices.</li>
+      <li>Built and deployed a <strong>Zabbix 7.0 LTS</strong> monitoring environment tracking <strong>77+ live infrastructure metrics</strong> with SNMP, custom dashboards, and alert triggers.</li>
+      <li><strong>Documentation</strong> — IT asset records, network diagrams, SOPs, and troubleshooting procedures that reduced repeat incidents and accelerated onboarding.</li>
+    </ul>
+    <div class="tl-techs">
+      <span class="tl-tech">Windows Server 2022</span><span class="tl-tech">Azure AD</span><span class="tl-tech">Microsoft 365</span><span class="tl-tech">Cisco Meraki</span><span class="tl-tech">FortiGate</span><span class="tl-tech">VMware</span><span class="tl-tech">PowerShell</span><span class="tl-tech">Zabbix 7.0</span><span class="tl-tech">Wireshark</span>
+    </div>
+  </div>
+
+  <div class="tl-divider"></div>
+
+  <!-- ── DELTA VISION SOLUTION ── -->
+  <div class="tl-item">
+    <div class="tl-period">January 2021 — August 2022 · 1 year 8 months</div>
+    <div class="tl-role">IT Support & Systems Coordinator</div>
+    <div class="tl-co">Delta Vision Solution · Ahmedabad, India</div>
+    <ul class="tl-bullets">
+      <li>Delivered <strong>Tier 1 and Tier 2 IT support</strong> across hardware, software, and network issues — maintaining uptime for internal operations and client-facing systems.</li>
+      <li>Administered system configurations, user accounts, and access permissions ensuring compliance with internal IT policies.</li>
+      <li>Troubleshot <strong>LAN/WAN connectivity</strong>, DNS resolution failures, and application-layer issues; documented root causes for the knowledge base.</li>
+      <li>Coordinated cross-functional teams on IT infrastructure projects, acting as the technical liaison between engineering and non-technical stakeholders.</li>
+      <li>Monitored system performance and flagged anomalies, contributing to proactive issue resolution before escalation.</li>
     </ul>
   </div>
-  <div class="tl-item">
-    <div class="tl-period">2021 — 2023</div>
-    <div class="tl-role">Diploma — Computer System Technician</div>
-    <div class="tl-co">Loyalist College · Toronto, Ontario</div>
+
+  <!-- ── WIS INTERNATIONAL ── -->
+  <div class="tl-item amber">
+    <div class="tl-period">December 2022 — Present · 3+ years</div>
+    <div class="tl-role">Inventory Supervisor II</div>
+    <div class="tl-co">WIS International · Toronto, ON</div>
     <ul class="tl-bullets">
-      <li>Comprehensive technical foundation: networking, systems administration, operating systems, hardware, and enterprise IT operations.</li>
-      <li>Earned <strong>CCNA</strong> and <strong>AWS Cloud Practitioner</strong> certifications.</li>
-      <li>Deep lab practice across routing protocols, Windows Server, virtualization, and network security fundamentals.</li>
+      <li>Managed multi-site operational teams across Toronto-area client locations, coordinating logistics and ensuring execution accuracy under time constraints.</li>
+      <li>Achieved <strong>98% inventory accuracy</strong> across audits through systematic process controls and discrepancy resolution protocols.</li>
+      <li>Trained and supervised Inventory Associates — developed SOPs that improved team efficiency and safety compliance.</li>
+      <li>Promoted from Inventory Associate to Supervisor II within <strong>18 months</strong>.</li>
     </ul>
+  </div>
+
+</div>`;
+}
+
+function htmlEducation() {
+  return `
+<div class="psec" style="margin-top:0">Formal Education</div>
+<div class="cert-list" style="margin-bottom:1.8rem;">
+  <div class="cert-item">
+    <span class="cert-icon">◉</span>
+    <div>
+      <div class="cert-name">Diploma — Computer System Technician</div>
+      <div class="cert-by">Loyalist College · Toronto, ON</div>
+      <div style="font-size:0.75rem;color:var(--muted);margin-top:0.3rem;">August 2022 — April 2024</div>
+    </div>
+  </div>
+</div>
+
+<div class="psec">Certifications</div>
+<div class="cert-list" style="margin-bottom:1.8rem;">
+  <div class="cert-item">
+    <span class="cert-icon">◈</span>
+    <div><div class="cert-name">Cisco Certified Network Associate (CCNA)</div><div class="cert-by">Cisco Systems</div></div>
+  </div>
+  <div class="cert-item">
+    <span class="cert-icon">☁</span>
+    <div><div class="cert-name">AWS Certified Cloud Practitioner (CLF-C02)</div><div class="cert-by">Amazon Web Services</div></div>
+  </div>
+  <div class="cert-item">
+    <span class="cert-icon">⬡</span>
+    <div><div class="cert-name">Prepare for Microsoft Azure Fundamentals (AZ-900)</div><div class="cert-by">Microsoft · LinkedIn Learning</div></div>
+  </div>
+</div>
+
+<div class="psec">Completed Courses</div>
+<div class="cert-list">
+  <div class="cert-item">
+    <span class="cert-icon">▣</span>
+    <div><div class="cert-name">Networking Basics</div><div class="cert-by">Cisco Networking Academy</div></div>
+  </div>
+  <div class="cert-item">
+    <span class="cert-icon">▣</span>
+    <div><div class="cert-name">Networking Devices and Initial Configuration</div><div class="cert-by">Cisco Networking Academy</div></div>
   </div>
 </div>`;
 }
 
+const CONTENT = {
+  about:      htmlAbout,
+  projects:   htmlProjects,
+  skills:     htmlSkills,
+  experience: htmlExperience,
+  contact:    htmlContact,
+  education:  htmlEducation,
+};
+
 function htmlContact() {
   return `
-<div class="status-badge"><div class="status-dot"></div><span class="status-label">Open to Senior Infrastructure Roles</span></div>
-<p class="bio">Open to cloud architecture positions, senior infrastructure roles, and forward-thinking organizations that take their systems as seriously as I do.</p>
+<div class="status-badge"><div class="status-dot"></div><span class="status-label">Open to IT Admin · Network Engineer Roles</span></div>
+<p class="bio">Open to IT Administrator, Network Administrator, Systems Administrator, and Junior Network Engineer roles across the GTA and remote.</p>
 <div class="psec">Reach Out</div>
 <div class="contact-rows">
   <a href="mailto:daksh4959@gmail.com" class="c-row">
@@ -1020,13 +1005,14 @@ function htmlContact() {
   <a href="https://github.com/Daksh2601" target="_blank" rel="noopener" class="c-row">
     <span class="c-icon">⌥</span><span class="c-text">github.com/Daksh2601</span><span class="c-arr">→</span>
   </a>
+  <a href="https://daksh2601.github.io/Portfolio/" target="_blank" rel="noopener" class="c-row">
+    <span class="c-icon">⊕</span><span class="c-text">daksh2601.github.io/Portfolio</span><span class="c-arr">→</span>
+  </a>
   <a href="https://daksh2601.github.io/dakshresume.github.io/" target="_blank" rel="noopener" class="c-row">
     <span class="c-icon">↓</span><span class="c-text">Download Resume (PDF)</span><span class="c-arr">→</span>
   </a>
 </div>`;
 }
-
-const CONTENT = { about: htmlAbout, projects: htmlProjects, skills: htmlSkills, experience: htmlExperience, contact: htmlContact };
 
 /* ═══════════════════════════════════════════════
    PANEL OPEN / CLOSE
@@ -1040,18 +1026,14 @@ const pTitleEl  = document.getElementById('p-title');
 const pBodyEl   = document.getElementById('p-body');
 
 function openPanel(id) {
-  if (activeNode) {
-    document.getElementById('node-' + activeNode)?.classList.remove('active');
-  }
+  if (activeNode) document.getElementById('node-' + activeNode)?.classList.remove('active');
   activeNode = id;
   document.getElementById('node-' + id)?.classList.add('active');
-
   const meta = PANEL_META[id];
   pNidEl.textContent   = meta.nid;
   pTitleEl.textContent = meta.title;
   pBodyEl.innerHTML    = CONTENT[id]();
   pBodyEl.scrollTop    = 0;
-
   panelEl.classList.add('open');
   overlayEl.classList.add('on');
 }
@@ -1059,10 +1041,7 @@ function openPanel(id) {
 function closePanel() {
   panelEl.classList.remove('open');
   overlayEl.classList.remove('on');
-  if (activeNode) {
-    document.getElementById('node-' + activeNode)?.classList.remove('active');
-    activeNode = null;
-  }
+  if (activeNode) { document.getElementById('node-' + activeNode)?.classList.remove('active'); activeNode = null; }
 }
 
 document.querySelectorAll('.node-g[data-node]').forEach(el => {
@@ -1078,22 +1057,14 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closePanel()
    EDGE TOOLTIP
 ═══════════════════════════════════════════════ */
 const etip = document.getElementById('etip');
-
 document.querySelectorAll('.edge-g').forEach(eg => {
-  eg.addEventListener('mouseenter', e => {
-    etip.textContent = eg.dataset.tip;
-    etip.classList.add('show');
-    moveTip(e);
-  });
+  eg.addEventListener('mouseenter', e => { etip.textContent = eg.dataset.tip; etip.classList.add('show'); moveTip(e); });
   eg.addEventListener('mousemove', moveTip);
   eg.addEventListener('mouseleave', () => etip.classList.remove('show'));
 });
-
 function moveTip(e) {
-  const x = e.clientX + 14;
-  const y = e.clientY - 34;
-  etip.style.left = Math.min(x, window.innerWidth - etip.offsetWidth - 20) + 'px';
-  etip.style.top  = y + 'px';
+  etip.style.left = Math.min(e.clientX + 14, window.innerWidth - etip.offsetWidth - 20) + 'px';
+  etip.style.top  = (e.clientY - 34) + 'px';
 }
 
 /* ═══════════════════════════════════════════════
@@ -1108,16 +1079,13 @@ function moveTip(e) {
 })();
 
 /* ═══════════════════════════════════════════════
-   CURSOR CHANGE ON NODES
+   CURSOR + MOBILE REVEAL
 ═══════════════════════════════════════════════ */
 document.querySelectorAll('.node-g[data-node]').forEach(el => {
   el.addEventListener('mouseenter', () => document.body.style.cursor = 'pointer');
   el.addEventListener('mouseleave', () => document.body.style.cursor = '');
 });
 
-/* ═══════════════════════════════════════════════
-   MOBILE SCROLL REVEAL
-═══════════════════════════════════════════════ */
 if (window.innerWidth <= 768) {
   const obs = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
